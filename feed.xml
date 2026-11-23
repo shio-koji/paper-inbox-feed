@@ -6,7 +6,14 @@
     <description>未確認の論文</description>
     <language>ja</language>
     <atom:link href="https://shio-koji.github.io/paper-inbox-feed/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 17 Nov 2026 00:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 13:56:00 GMT</lastBuildDate>
+    <item>
+      <title>Closing the Analyze-to-Design Gap: An Authorization-Bounded Agent for Self-Driving Laboratories</title>
+      <link>https://app.notion.com/p/Liu-et-al-2026-4211cbd71bb081c1a540dbad4275ea6e</link>
+      <description>自律ラボ向けに、人間が定めた権限の範囲内で動くLC-MS操作エージェントを構築した。最高収率条件を平均14.5回目のランダム順に対し約7回目で測定した。</description>
+      <guid isPermaLink="false">notion:4211cbd7-1bb0-81c1-a540-dbad4275ea6e</guid>
+      <pubDate>Mon, 23 Nov 2026 13:56:00 GMT</pubDate>
+    </item>
     <item>
       <title>An AI-native experimental laboratory for autonomous biomolecular operations</title>
       <link>https://app.notion.com/p/Wu-et-al-2026-41b1cbd71bb081a19367dce411d6d1fa</link>
@@ -34,13 +41,6 @@
       <description>BioAgentは、未知の実験プロトコルに必要なスキルを自律的に獲得し、実行中の妥当性も検証するエージェントである。2つの双腕タスクで完遂率66%と58%を達成した。</description>
       <guid isPermaLink="false">notion:41b1cbd7-1bb0-8112-9f7b-d9237c7df590</guid>
       <pubDate>Tue, 17 Nov 2026 00:22:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>BenchBench-Protocol: Evaluating Real-World Wet-Lab Protocol Reasoning and Modification</title>
-      <link>https://app.notion.com/p/Sivakumar-et-al-2026-41b1cbd71bb08178a52ac424ff03d3cd</link>
-      <description>実験者が実際に行ったプロトコル改変149件から、LLM向けのウェット実験推論ベンチマークBenchBench-Protocolを構築した。最高のClaude Opus 5でも正規化スコア59.2%で、未飽和だった。</description>
-      <guid isPermaLink="false">notion:41b1cbd7-1bb0-8178-a52a-c424ff03d3cd</guid>
-      <pubDate>Tue, 17 Nov 2026 00:21:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
